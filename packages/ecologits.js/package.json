@@ -1,6 +1,6 @@
 {
     "name": "@ecologits/ecologits.js",
-    "version": "3.0.0",
+    "version": "3.1.0",
     "description": "Core library for the Ecologits project, port of the ecologits methodology to TypeScript",
     "type": "module",
     "sideEffects": false,
