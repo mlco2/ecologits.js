@@ -34,7 +34,7 @@ internal behaviours that are pinned for the port but are not part of this contra
 - **MAJOR** — a contract change that can alter output for the same inputs and bundled data,
   or removal or renaming of a vector outside a data refresh.
 - **MINOR** — additive vectors, new optional contract surface, or a refresh of the bundled
-  model registry or electricity mixes. A refresh can add or remove models and aliases,
+  model registry, electricity mixes or providers. A refresh can add or remove models and aliases,
   change estimates, and update or remove the corresponding conformance cases.
 - **PATCH** — clarifications and documentation only.
 

@@ -41,7 +41,7 @@ is part of the contract.
 
 ```json
 {
-    "specVersion": "0.3.0",
+    "specVersion": "0.4.0",
     "reference": {
         "implementation": "ecologits",
         "version": "0.12.0",
