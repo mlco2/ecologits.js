@@ -52,6 +52,19 @@ export interface ElectricityMixData {
     warnings: string[] | null;
 }
 
+/** A provider assumption and the URLs it comes from. */
+export interface SourcedValueData<T> {
+    value: T;
+    sources: string[];
+}
+
+/** A provider entry of `providers.json`: default datacenter location, PUE and WUE (L/kWh). */
+export interface ProviderData {
+    location: SourcedValueData<string>;
+    pue: SourcedValueData<ValueOrRangeData>;
+    wue: SourcedValueData<ValueOrRangeData>;
+}
+
 /** Top-level structure of `electricity_mixes.json`. */
 export interface ElectricityMixesFileData {
     electricity_mixes: ElectricityMixData[] | null;

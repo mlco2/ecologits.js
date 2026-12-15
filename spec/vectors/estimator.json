@@ -1161,7 +1161,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1206,7 +1206,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.268508392835555e-05,
-      "max": 5.4929441838886843e-05
+      "max": 5.5037841090508454e-05
      },
      "unit": "L"
     },
@@ -1254,7 +1254,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.268508392835555e-05,
-       "max": 5.4929441838886843e-05
+       "max": 5.5037841090508454e-05
       },
       "unit": "L"
      }
@@ -1300,7 +1300,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1345,7 +1345,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.5106679791038054e-05,
-      "max": 5.804568050717127e-05
+      "max": 5.816022942877327e-05
      },
      "unit": "L"
     },
@@ -1393,7 +1393,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.5106679791038054e-05,
-       "max": 5.804568050717127e-05
+       "max": 5.816022942877327e-05
       },
       "unit": "L"
      }
@@ -1439,7 +1439,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1484,7 +1484,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -1532,7 +1532,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -1578,7 +1578,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1623,7 +1623,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.147428599701431e-05,
-      "max": 5.337132250474464e-05
+      "max": 5.347664692137605e-05
      },
      "unit": "L"
     },
@@ -1671,7 +1671,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.147428599701431e-05,
-       "max": 5.337132250474464e-05
+       "max": 5.347664692137605e-05
       },
       "unit": "L"
      }
@@ -1717,7 +1717,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1762,7 +1762,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00021917225296707218,
-      "max": 0.0002820425407212357
+      "max": 0.00028259913112733
      },
      "unit": "L"
     },
@@ -1810,7 +1810,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00021917225296707218,
-       "max": 0.0002820425407212357
+       "max": 0.00028259913112733
       },
       "unit": "L"
      }
@@ -1856,7 +1856,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -1901,7 +1901,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00021917225296707218,
-      "max": 0.0002820425407212357
+      "max": 0.00028259913112733
      },
      "unit": "L"
     },
@@ -1949,7 +1949,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00021917225296707218,
-       "max": 0.0002820425407212357
+       "max": 0.00028259913112733
       },
       "unit": "L"
      }
@@ -1995,7 +1995,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2040,7 +2040,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3185547073309946e-05,
-      "max": 5.557346449699896e-05
+      "max": 5.568313468041652e-05
      },
      "unit": "L"
     },
@@ -2088,7 +2088,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3185547073309946e-05,
-       "max": 5.557346449699896e-05
+       "max": 5.568313468041652e-05
       },
       "unit": "L"
      }
@@ -2134,7 +2134,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2179,7 +2179,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3185547073309946e-05,
-      "max": 5.557346449699896e-05
+      "max": 5.568313468041652e-05
      },
      "unit": "L"
     },
@@ -2227,7 +2227,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3185547073309946e-05,
-       "max": 5.557346449699896e-05
+       "max": 5.568313468041652e-05
       },
       "unit": "L"
      }
@@ -2273,7 +2273,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2318,7 +2318,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 9.093983834088086e-05,
-      "max": 0.00011702623261482786
+      "max": 0.00011725717535902597
      },
      "unit": "L"
     },
@@ -2366,7 +2366,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 9.093983834088086e-05,
-       "max": 0.00011702623261482786
+       "max": 0.00011725717535902597
       },
       "unit": "L"
      }
@@ -2412,7 +2412,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2457,7 +2457,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 9.093983834088086e-05,
-      "max": 0.00011702623261482786
+      "max": 0.00011725717535902597
      },
      "unit": "L"
     },
@@ -2505,7 +2505,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 9.093983834088086e-05,
-       "max": 0.00011702623261482786
+       "max": 0.00011725717535902597
       },
       "unit": "L"
      }
@@ -2551,7 +2551,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2596,7 +2596,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3185547073309946e-05,
-      "max": 5.557346449699896e-05
+      "max": 5.568313468041652e-05
      },
      "unit": "L"
     },
@@ -2644,7 +2644,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3185547073309946e-05,
-       "max": 5.557346449699896e-05
+       "max": 5.568313468041652e-05
       },
       "unit": "L"
      }
@@ -2690,7 +2690,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2735,7 +2735,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -2783,7 +2783,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -2829,7 +2829,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -2874,7 +2874,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -2922,7 +2922,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -2968,7 +2968,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3013,7 +3013,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3189583066414414e-05,
-      "max": 5.557865822811277e-05
+      "max": 5.5688338660980294e-05
      },
      "unit": "L"
     },
@@ -3061,7 +3061,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3189583066414414e-05,
-       "max": 5.557865822811277e-05
+       "max": 5.5688338660980294e-05
       },
       "unit": "L"
      }
@@ -3107,7 +3107,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3152,7 +3152,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3189583066414414e-05,
-      "max": 5.557865822811277e-05
+      "max": 5.5688338660980294e-05
      },
      "unit": "L"
     },
@@ -3200,7 +3200,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3189583066414414e-05,
-       "max": 5.557865822811277e-05
+       "max": 5.5688338660980294e-05
       },
       "unit": "L"
      }
@@ -3246,7 +3246,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3291,7 +3291,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.924357272312066e-05,
-      "max": 6.336925489882382e-05
+      "max": 6.349430950664232e-05
      },
      "unit": "L"
     },
@@ -3339,7 +3339,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.924357272312066e-05,
-       "max": 6.336925489882382e-05
+       "max": 6.349430950664232e-05
       },
       "unit": "L"
      }
@@ -3385,7 +3385,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3430,7 +3430,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3189583066414414e-05,
-      "max": 5.557865822811277e-05
+      "max": 5.5688338660980294e-05
      },
      "unit": "L"
     },
@@ -3478,7 +3478,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3189583066414414e-05,
-       "max": 5.557865822811277e-05
+       "max": 5.5688338660980294e-05
       },
       "unit": "L"
      }
@@ -3524,7 +3524,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3569,7 +3569,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.5207579618649825e-05,
-      "max": 5.817552378501645e-05
+      "max": 5.8290328942867634e-05
      },
      "unit": "L"
     },
@@ -3617,7 +3617,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.5207579618649825e-05,
-       "max": 5.817552378501645e-05
+       "max": 5.8290328942867634e-05
       },
       "unit": "L"
      }
@@ -3663,7 +3663,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3708,7 +3708,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.5207579618649825e-05,
-      "max": 5.817552378501645e-05
+      "max": 5.8290328942867634e-05
      },
      "unit": "L"
     },
@@ -3756,7 +3756,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.5207579618649825e-05,
-       "max": 5.817552378501645e-05
+       "max": 5.8290328942867634e-05
       },
       "unit": "L"
      }
@@ -3802,7 +3802,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3847,7 +3847,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0003589951980783595,
-      "max": 0.00046197416142797784
+      "max": 0.00046288583377874
      },
      "unit": "L"
     },
@@ -3895,7 +3895,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0003589951980783595,
-       "max": 0.00046197416142797784
+       "max": 0.00046288583377874
       },
       "unit": "L"
      }
@@ -3941,7 +3941,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -3986,7 +3986,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3185547073309946e-05,
-      "max": 5.557346449699896e-05
+      "max": 5.568313468041652e-05
      },
      "unit": "L"
     },
@@ -4034,7 +4034,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3185547073309946e-05,
-       "max": 5.557346449699896e-05
+       "max": 5.568313468041652e-05
       },
       "unit": "L"
      }
@@ -4080,7 +4080,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4125,7 +4125,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4173,7 +4173,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4219,7 +4219,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4264,7 +4264,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4312,7 +4312,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4358,7 +4358,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4403,7 +4403,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4451,7 +4451,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4497,7 +4497,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4542,7 +4542,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4590,7 +4590,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4636,7 +4636,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4681,7 +4681,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4729,7 +4729,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4775,7 +4775,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4820,7 +4820,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -4868,7 +4868,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -4914,7 +4914,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -4959,7 +4959,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -5007,7 +5007,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -5053,7 +5053,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5098,7 +5098,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000448353768833232,
-      "max": 0.0005769655346047136
+      "max": 0.0005781041340528212
      },
      "unit": "L"
     },
@@ -5146,7 +5146,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000448353768833232,
-       "max": 0.0005769655346047136
+       "max": 0.0005781041340528212
       },
       "unit": "L"
      }
@@ -5192,7 +5192,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5237,7 +5237,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3189583066414414e-05,
-      "max": 5.557865822811277e-05
+      "max": 5.5688338660980294e-05
      },
      "unit": "L"
     },
@@ -5285,7 +5285,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3189583066414414e-05,
-       "max": 5.557865822811277e-05
+       "max": 5.5688338660980294e-05
       },
       "unit": "L"
      }
@@ -5331,7 +5331,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5376,7 +5376,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.924357272312066e-05,
-      "max": 6.336925489882382e-05
+      "max": 6.349430950664232e-05
      },
      "unit": "L"
     },
@@ -5424,7 +5424,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.924357272312066e-05,
-       "max": 6.336925489882382e-05
+       "max": 6.349430950664232e-05
       },
       "unit": "L"
      }
@@ -5470,7 +5470,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5515,7 +5515,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -5563,7 +5563,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -5609,7 +5609,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5654,7 +5654,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -5702,7 +5702,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -5748,7 +5748,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5793,7 +5793,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000274949677670859,
-      "max": 0.0003538199047140534
+      "max": 0.0003545181425186961
      },
      "unit": "L"
     },
@@ -5841,7 +5841,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000274949677670859,
-       "max": 0.0003538199047140534
+       "max": 0.0003545181425186961
       },
       "unit": "L"
      }
@@ -5887,7 +5887,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -5932,7 +5932,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000274949677670859,
-      "max": 0.0003538199047140534
+      "max": 0.0003545181425186961
      },
      "unit": "L"
     },
@@ -5980,7 +5980,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000274949677670859,
-       "max": 0.0003538199047140534
+       "max": 0.0003545181425186961
       },
       "unit": "L"
      }
@@ -6026,7 +6026,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6071,7 +6071,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0032650282913699456,
-      "max": 0.004201612486791586
+      "max": 0.004209904062928625
      },
      "unit": "L"
     },
@@ -6119,7 +6119,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0032650282913699456,
-       "max": 0.004201612486791586
+       "max": 0.004209904062928625
       },
       "unit": "L"
      }
@@ -6165,7 +6165,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6210,7 +6210,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0032650282913699456,
-      "max": 0.004201612486791586
+      "max": 0.004209904062928625
      },
      "unit": "L"
     },
@@ -6258,7 +6258,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0032650282913699456,
-       "max": 0.004201612486791586
+       "max": 0.004209904062928625
       },
       "unit": "L"
      }
@@ -6304,7 +6304,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6349,7 +6349,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0032651574431492884,
-      "max": 0.004201778686187227
+      "max": 0.004210070590306665
      },
      "unit": "L"
     },
@@ -6397,7 +6397,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0032651574431492884,
-       "max": 0.004201778686187227
+       "max": 0.004210070590306665
       },
       "unit": "L"
      }
@@ -6443,7 +6443,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6488,7 +6488,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0032651574431492884,
-      "max": 0.004201778686187227
+      "max": 0.004210070590306665
      },
      "unit": "L"
     },
@@ -6536,7 +6536,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0032651574431492884,
-       "max": 0.004201778686187227
+       "max": 0.004210070590306665
       },
       "unit": "L"
      }
@@ -6582,7 +6582,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6627,7 +6627,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -6675,7 +6675,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -6721,7 +6721,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6766,7 +6766,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -6814,7 +6814,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -6860,7 +6860,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -6905,7 +6905,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.0376495872598247e-05,
-      "max": 5.1958627641789046e-05
+      "max": 5.2061164208029344e-05
      },
      "unit": "L"
     },
@@ -6953,7 +6953,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.0376495872598247e-05,
-       "max": 5.1958627641789046e-05
+       "max": 5.2061164208029344e-05
       },
       "unit": "L"
      }
@@ -6999,7 +6999,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7044,7 +7044,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -7092,7 +7092,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -7138,7 +7138,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7183,7 +7183,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -7231,7 +7231,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -7277,7 +7277,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7322,7 +7322,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000274949677670859,
-      "max": 0.0003538199047140534
+      "max": 0.0003545181425186961
      },
      "unit": "L"
     },
@@ -7370,7 +7370,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000274949677670859,
-       "max": 0.0003538199047140534
+       "max": 0.0003545181425186961
       },
       "unit": "L"
      }
@@ -7416,7 +7416,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7461,7 +7461,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.000274949677670859,
-      "max": 0.0003538199047140534
+      "max": 0.0003545181425186961
      },
      "unit": "L"
     },
@@ -7509,7 +7509,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.000274949677670859,
-       "max": 0.0003538199047140534
+       "max": 0.0003545181425186961
       },
       "unit": "L"
      }
@@ -7555,7 +7555,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7600,7 +7600,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -7648,7 +7648,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -7694,7 +7694,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7739,7 +7739,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.2983747418086405e-05,
-      "max": 5.53137779413086e-05
+      "max": 5.542293565222779e-05
      },
      "unit": "L"
     },
@@ -7787,7 +7787,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.2983747418086405e-05,
-       "max": 5.53137779413086e-05
+       "max": 5.542293565222779e-05
       },
       "unit": "L"
      }
@@ -7833,7 +7833,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -7878,7 +7878,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551835108769408e-05,
-      "max": 5.8575441080779615e-05
+      "max": 5.869103544627828e-05
      },
      "unit": "L"
     },
@@ -7926,7 +7926,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551835108769408e-05,
-       "max": 5.8575441080779615e-05
+       "max": 5.869103544627828e-05
       },
       "unit": "L"
      }
@@ -7972,7 +7972,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8017,7 +8017,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027241507400125133,
-      "max": 0.0003505582415745824
+      "max": 0.0003512500427246456
      },
      "unit": "L"
     },
@@ -8065,7 +8065,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027241507400125133,
-       "max": 0.0003505582415745824
+       "max": 0.0003512500427246456
       },
       "unit": "L"
      }
@@ -8111,7 +8111,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8156,7 +8156,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.2983747418086405e-05,
-      "max": 5.53137779413086e-05
+      "max": 5.542293565222779e-05
      },
      "unit": "L"
     },
@@ -8204,7 +8204,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.2983747418086405e-05,
-       "max": 5.53137779413086e-05
+       "max": 5.542293565222779e-05
       },
       "unit": "L"
      }
@@ -8250,7 +8250,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8295,7 +8295,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551835108769408e-05,
-      "max": 5.8575441080779615e-05
+      "max": 5.869103544627828e-05
      },
      "unit": "L"
     },
@@ -8343,7 +8343,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551835108769408e-05,
-       "max": 5.8575441080779615e-05
+       "max": 5.869103544627828e-05
       },
       "unit": "L"
      }
@@ -8389,7 +8389,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8434,7 +8434,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027241507400125133,
-      "max": 0.0003505582415745824
+      "max": 0.0003512500427246456
      },
      "unit": "L"
     },
@@ -8482,7 +8482,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027241507400125133,
-       "max": 0.0003505582415745824
+       "max": 0.0003512500427246456
       },
       "unit": "L"
      }
@@ -8528,7 +8528,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8573,7 +8573,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -8621,7 +8621,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -8667,7 +8667,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8712,7 +8712,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551027910148514e-05,
-      "max": 5.8565053618552e-05
+      "max": 5.8680627485150734e-05
      },
      "unit": "L"
     },
@@ -8760,7 +8760,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551027910148514e-05,
-       "max": 5.8565053618552e-05
+       "max": 5.8680627485150734e-05
       },
       "unit": "L"
      }
@@ -8806,7 +8806,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8851,7 +8851,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027406175918787547,
-      "max": 0.00035267728386901583
+      "max": 0.00035337326679466566
      },
      "unit": "L"
     },
@@ -8899,7 +8899,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027406175918787547,
-       "max": 0.00035267728386901583
+       "max": 0.00035337326679466566
       },
       "unit": "L"
      }
@@ -8945,7 +8945,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -8990,7 +8990,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -9038,7 +9038,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -9084,7 +9084,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9129,7 +9129,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551027910148514e-05,
-      "max": 5.8565053618552e-05
+      "max": 5.8680627485150734e-05
      },
      "unit": "L"
     },
@@ -9177,7 +9177,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551027910148514e-05,
-       "max": 5.8565053618552e-05
+       "max": 5.8680627485150734e-05
       },
       "unit": "L"
      }
@@ -9223,7 +9223,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9268,7 +9268,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027406175918787547,
-      "max": 0.00035267728386901583
+      "max": 0.00035337326679466566
      },
      "unit": "L"
     },
@@ -9316,7 +9316,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027406175918787547,
-       "max": 0.00035267728386901583
+       "max": 0.00035337326679466566
       },
       "unit": "L"
      }
@@ -9362,7 +9362,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9407,7 +9407,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -9455,7 +9455,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -9501,7 +9501,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9546,7 +9546,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -9594,7 +9594,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -9640,7 +9640,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9685,7 +9685,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551027910148514e-05,
-      "max": 5.8565053618552e-05
+      "max": 5.8680627485150734e-05
      },
      "unit": "L"
     },
@@ -9733,7 +9733,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551027910148514e-05,
-       "max": 5.8565053618552e-05
+       "max": 5.8680627485150734e-05
       },
       "unit": "L"
      }
@@ -9779,7 +9779,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9824,7 +9824,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00010797172924174776,
-      "max": 0.0001389437779150949
+      "max": 0.00013921797333815513
      },
      "unit": "L"
     },
@@ -9872,7 +9872,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00010797172924174776,
-       "max": 0.0001389437779150949
+       "max": 0.00013921797333815513
       },
       "unit": "L"
      }
@@ -9918,7 +9918,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -9963,7 +9963,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027406175918787547,
-      "max": 0.00035267728386901583
+      "max": 0.00035337326679466566
      },
      "unit": "L"
     },
@@ -10011,7 +10011,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027406175918787547,
-       "max": 0.00035267728386901583
+       "max": 0.00035337326679466566
       },
       "unit": "L"
      }
@@ -10057,7 +10057,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10102,7 +10102,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -10150,7 +10150,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -10196,7 +10196,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10241,7 +10241,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00010797172924174776,
-      "max": 0.0001389437779150949
+      "max": 0.00013921797333815513
      },
      "unit": "L"
     },
@@ -10289,7 +10289,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00010797172924174776,
-       "max": 0.0001389437779150949
+       "max": 0.00013921797333815513
       },
       "unit": "L"
      }
@@ -10335,7 +10335,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10380,7 +10380,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551027910148514e-05,
-      "max": 5.8565053618552e-05
+      "max": 5.8680627485150734e-05
      },
      "unit": "L"
     },
@@ -10428,7 +10428,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551027910148514e-05,
-       "max": 5.8565053618552e-05
+       "max": 5.8680627485150734e-05
       },
       "unit": "L"
      }
@@ -10474,7 +10474,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10519,7 +10519,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027406175918787547,
-      "max": 0.00035267728386901583
+      "max": 0.00035337326679466566
      },
      "unit": "L"
     },
@@ -10567,7 +10567,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027406175918787547,
-       "max": 0.00035267728386901583
+       "max": 0.00035337326679466566
       },
       "unit": "L"
      }
@@ -10613,7 +10613,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10658,7 +10658,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -10706,7 +10706,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -10752,7 +10752,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10797,7 +10797,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.551027910148514e-05,
-      "max": 5.8565053618552e-05
+      "max": 5.8680627485150734e-05
      },
      "unit": "L"
     },
@@ -10845,7 +10845,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.551027910148514e-05,
-       "max": 5.8565053618552e-05
+       "max": 5.8680627485150734e-05
       },
       "unit": "L"
      }
@@ -10891,7 +10891,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -10936,7 +10936,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00010797172924174776,
-      "max": 0.0001389437779150949
+      "max": 0.00013921797333815513
      },
      "unit": "L"
     },
@@ -10984,7 +10984,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00010797172924174776,
-       "max": 0.0001389437779150949
+       "max": 0.00013921797333815513
       },
       "unit": "L"
      }
@@ -11030,7 +11030,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11075,7 +11075,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00027406175918787547,
-      "max": 0.00035267728386901583
+      "max": 0.00035337326679466566
      },
      "unit": "L"
     },
@@ -11123,7 +11123,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00027406175918787547,
-       "max": 0.00035267728386901583
+       "max": 0.00035337326679466566
       },
       "unit": "L"
      }
@@ -11169,7 +11169,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11214,7 +11214,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.350439052856314e-05,
-      "max": 5.598376925498975e-05
+      "max": 5.6094249144954717e-05
      },
      "unit": "L"
     },
@@ -11262,7 +11262,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.350439052856314e-05,
-       "max": 5.598376925498975e-05
+       "max": 5.6094249144954717e-05
       },
       "unit": "L"
      }
@@ -11308,7 +11308,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11353,7 +11353,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00010876278389022404,
-      "max": 0.00013996174921340114
+      "max": 0.00014023795352865497
      },
      "unit": "L"
     },
@@ -11401,7 +11401,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00010876278389022404,
-       "max": 0.00013996174921340114
+       "max": 0.00014023795352865497
       },
       "unit": "L"
      }
@@ -11447,7 +11447,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11492,7 +11492,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0003286445299327389,
-      "max": 0.0004229173034521465
+      "max": 0.00042375189993915444
      },
      "unit": "L"
     },
@@ -11540,7 +11540,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0003286445299327389,
-       "max": 0.0004229173034521465
+       "max": 0.00042375189993915444
       },
       "unit": "L"
      }
@@ -11586,7 +11586,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11631,7 +11631,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00012496326021156992,
-      "max": 0.00016080938590422387
+      "max": 0.00016112673151164652
      },
      "unit": "L"
     },
@@ -11679,7 +11679,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00012496326021156992,
-       "max": 0.00016080938590422387
+       "max": 0.00016112673151164652
       },
       "unit": "L"
      }
@@ -11725,7 +11725,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11770,7 +11770,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00010876278389022404,
-      "max": 0.00013996174921340114
+      "max": 0.00014023795352865497
      },
      "unit": "L"
     },
@@ -11818,7 +11818,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00010876278389022404,
-       "max": 0.00013996174921340114
+       "max": 0.00014023795352865497
       },
       "unit": "L"
      }
@@ -11864,7 +11864,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -11909,7 +11909,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.795205492968999e-05,
-      "max": 6.170726094240546e-05
+      "max": 6.182903572623442e-05
      },
      "unit": "L"
     },
@@ -11957,7 +11957,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.795205492968999e-05,
-       "max": 6.170726094240546e-05
+       "max": 6.182903572623442e-05
       },
       "unit": "L"
      }
@@ -12003,7 +12003,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12048,7 +12048,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.131688226593995e-05,
-      "max": 5.316876699130616e-05
+      "max": 5.3273691679388844e-05
      },
      "unit": "L"
     },
@@ -12096,7 +12096,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.131688226593995e-05,
-       "max": 5.316876699130616e-05
+       "max": 5.3273691679388844e-05
       },
       "unit": "L"
      }
@@ -12142,7 +12142,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12187,7 +12187,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.131688226593995e-05,
-      "max": 5.316876699130616e-05
+      "max": 5.3273691679388844e-05
      },
      "unit": "L"
     },
@@ -12235,7 +12235,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.131688226593995e-05,
-       "max": 5.316876699130616e-05
+       "max": 5.3273691679388844e-05
       },
       "unit": "L"
      }
@@ -12281,7 +12281,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12326,7 +12326,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.399274569420411e-05,
-      "max": 5.6612210719760433e-05
+      "max": 5.672393079317145e-05
      },
      "unit": "L"
     },
@@ -12374,7 +12374,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.399274569420411e-05,
-       "max": 5.6612210719760433e-05
+       "max": 5.672393079317145e-05
       },
       "unit": "L"
      }
@@ -12420,7 +12420,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12465,7 +12465,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.399274569420411e-05,
-      "max": 5.6612210719760433e-05
+      "max": 5.672393079317145e-05
      },
      "unit": "L"
     },
@@ -12513,7 +12513,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.399274569420411e-05,
-       "max": 5.6612210719760433e-05
+       "max": 5.672393079317145e-05
       },
       "unit": "L"
      }
@@ -12559,7 +12559,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12604,7 +12604,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 5.125349728914713e-05,
-      "max": 6.595573299349987e-05
+      "max": 6.60858918274021e-05
      },
      "unit": "L"
     },
@@ -12652,7 +12652,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 5.125349728914713e-05,
-       "max": 6.595573299349987e-05
+       "max": 6.60858918274021e-05
       },
       "unit": "L"
      }
@@ -12698,7 +12698,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12743,7 +12743,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 5.125349728914713e-05,
-      "max": 6.595573299349987e-05
+      "max": 6.60858918274021e-05
      },
      "unit": "L"
     },
@@ -12791,7 +12791,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 5.125349728914713e-05,
-       "max": 6.595573299349987e-05
+       "max": 6.60858918274021e-05
       },
       "unit": "L"
      }
@@ -12837,7 +12837,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -12882,7 +12882,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -12930,7 +12930,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -12976,7 +12976,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13021,7 +13021,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -13069,7 +13069,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -13115,7 +13115,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13160,7 +13160,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3895881859696804e-05,
-      "max": 5.648756117302905e-05
+      "max": 5.6599035259640854e-05
      },
      "unit": "L"
     },
@@ -13208,7 +13208,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3895881859696804e-05,
-       "max": 5.648756117302905e-05
+       "max": 5.6599035259640854e-05
       },
       "unit": "L"
      }
@@ -13254,7 +13254,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13299,7 +13299,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3895881859696804e-05,
-      "max": 5.648756117302905e-05
+      "max": 5.6599035259640854e-05
      },
      "unit": "L"
     },
@@ -13347,7 +13347,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3895881859696804e-05,
-       "max": 5.648756117302905e-05
+       "max": 5.6599035259640854e-05
       },
       "unit": "L"
      }
@@ -13393,7 +13393,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13438,7 +13438,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 5.11606694477443e-05,
-      "max": 6.58362771778823e-05
+      "max": 6.596620027443529e-05
      },
      "unit": "L"
     },
@@ -13486,7 +13486,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 5.11606694477443e-05,
-       "max": 6.58362771778823e-05
+       "max": 6.596620027443529e-05
       },
       "unit": "L"
      }
@@ -13532,7 +13532,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13577,7 +13577,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 5.11606694477443e-05,
-      "max": 6.58362771778823e-05
+      "max": 6.596620027443529e-05
      },
      "unit": "L"
     },
@@ -13625,7 +13625,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 5.11606694477443e-05,
-       "max": 6.58362771778823e-05
+       "max": 6.596620027443529e-05
       },
       "unit": "L"
      }
@@ -13671,7 +13671,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13716,7 +13716,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3895881859696804e-05,
-      "max": 5.648756117302905e-05
+      "max": 5.6599035259640854e-05
      },
      "unit": "L"
     },
@@ -13764,7 +13764,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3895881859696804e-05,
-       "max": 5.648756117302905e-05
+       "max": 5.6599035259640854e-05
       },
       "unit": "L"
      }
@@ -13810,7 +13810,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13855,7 +13855,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3895881859696804e-05,
-      "max": 5.648756117302905e-05
+      "max": 5.6599035259640854e-05
      },
      "unit": "L"
     },
@@ -13903,7 +13903,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3895881859696804e-05,
-       "max": 5.648756117302905e-05
+       "max": 5.6599035259640854e-05
       },
       "unit": "L"
      }
@@ -13949,7 +13949,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -13994,7 +13994,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.127652233489524e-05,
-      "max": 5.3116829680168086e-05
+      "max": 5.3221651873751096e-05
      },
      "unit": "L"
     },
@@ -14042,7 +14042,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.127652233489524e-05,
-       "max": 5.3116829680168086e-05
+       "max": 5.3221651873751096e-05
       },
       "unit": "L"
      }
@@ -14088,7 +14088,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14133,7 +14133,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -14181,7 +14181,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -14227,7 +14227,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14272,7 +14272,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -14320,7 +14320,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -14366,7 +14366,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14411,7 +14411,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -14459,7 +14459,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -14505,7 +14505,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14550,7 +14550,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -14598,7 +14598,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -14644,7 +14644,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14689,7 +14689,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -14737,7 +14737,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -14783,7 +14783,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14828,7 +14828,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -14876,7 +14876,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -14922,7 +14922,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -14967,7 +14967,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -15015,7 +15015,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -15061,7 +15061,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15106,7 +15106,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -15154,7 +15154,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -15200,7 +15200,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15245,7 +15245,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -15293,7 +15293,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -15339,7 +15339,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15384,7 +15384,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -15432,7 +15432,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -15478,7 +15478,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15523,7 +15523,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -15571,7 +15571,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -15617,7 +15617,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15662,7 +15662,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -15710,7 +15710,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -15756,7 +15756,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15801,7 +15801,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.127652233489524e-05,
-      "max": 5.3116829680168086e-05
+      "max": 5.3221651873751096e-05
      },
      "unit": "L"
     },
@@ -15849,7 +15849,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.127652233489524e-05,
-       "max": 5.3116829680168086e-05
+       "max": 5.3221651873751096e-05
       },
       "unit": "L"
      }
@@ -15895,7 +15895,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -15940,7 +15940,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -15988,7 +15988,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -16034,7 +16034,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16079,7 +16079,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -16127,7 +16127,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -16173,7 +16173,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16218,7 +16218,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -16266,7 +16266,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -16312,7 +16312,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16357,7 +16357,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -16405,7 +16405,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -16451,7 +16451,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16496,7 +16496,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.127652233489524e-05,
-      "max": 5.3116829680168086e-05
+      "max": 5.3221651873751096e-05
      },
      "unit": "L"
     },
@@ -16544,7 +16544,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.127652233489524e-05,
-       "max": 5.3116829680168086e-05
+       "max": 5.3221651873751096e-05
       },
       "unit": "L"
      }
@@ -16590,7 +16590,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16635,7 +16635,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -16683,7 +16683,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -16729,7 +16729,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16774,7 +16774,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -16822,7 +16822,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -16868,7 +16868,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -16913,7 +16913,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -16961,7 +16961,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -17007,7 +17007,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17052,7 +17052,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -17100,7 +17100,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -17146,7 +17146,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17191,7 +17191,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -17239,7 +17239,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -17285,7 +17285,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17330,7 +17330,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -17378,7 +17378,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -17424,7 +17424,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17469,7 +17469,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3710226176891154e-05,
-      "max": 5.624864954179392e-05
+      "max": 5.635965215370723e-05
      },
      "unit": "L"
     },
@@ -17517,7 +17517,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3710226176891154e-05,
-       "max": 5.624864954179392e-05
+       "max": 5.635965215370723e-05
       },
       "unit": "L"
      }
@@ -17563,7 +17563,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17608,7 +17608,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.127652233489524e-05,
-      "max": 5.3116829680168086e-05
+      "max": 5.3221651873751096e-05
      },
      "unit": "L"
     },
@@ -17656,7 +17656,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.127652233489524e-05,
-       "max": 5.3116829680168086e-05
+       "max": 5.3221651873751096e-05
       },
       "unit": "L"
      }
@@ -17702,7 +17702,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17747,7 +17747,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.127652233489524e-05,
-      "max": 5.3116829680168086e-05
+      "max": 5.3221651873751096e-05
      },
      "unit": "L"
     },
@@ -17795,7 +17795,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.127652233489524e-05,
-       "max": 5.3116829680168086e-05
+       "max": 5.3221651873751096e-05
       },
       "unit": "L"
      }
@@ -17841,7 +17841,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -17886,7 +17886,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -17934,7 +17934,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -17980,7 +17980,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18025,7 +18025,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -18073,7 +18073,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -18119,7 +18119,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18164,7 +18164,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -18212,7 +18212,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -18258,7 +18258,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18303,7 +18303,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -18351,7 +18351,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -18397,7 +18397,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18442,7 +18442,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -18490,7 +18490,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -18536,7 +18536,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18581,7 +18581,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -18629,7 +18629,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -18675,7 +18675,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18720,7 +18720,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -18768,7 +18768,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -18814,7 +18814,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18859,7 +18859,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -18907,7 +18907,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -18953,7 +18953,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -18998,7 +18998,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -19046,7 +19046,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -19092,7 +19092,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19137,7 +19137,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -19185,7 +19185,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -19231,7 +19231,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19276,7 +19276,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -19324,7 +19324,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -19370,7 +19370,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19415,7 +19415,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -19463,7 +19463,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -19509,7 +19509,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19554,7 +19554,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -19602,7 +19602,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -19648,7 +19648,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19693,7 +19693,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -19741,7 +19741,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -19787,7 +19787,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19832,7 +19832,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -19880,7 +19880,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -19926,7 +19926,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -19971,7 +19971,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -20019,7 +20019,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -20065,7 +20065,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20110,7 +20110,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -20158,7 +20158,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -20204,7 +20204,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20249,7 +20249,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -20297,7 +20297,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -20343,7 +20343,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20388,7 +20388,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -20436,7 +20436,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -20482,7 +20482,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20527,7 +20527,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -20575,7 +20575,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -20621,7 +20621,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20666,7 +20666,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -20714,7 +20714,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -20760,7 +20760,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20805,7 +20805,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -20853,7 +20853,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -20899,7 +20899,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -20944,7 +20944,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -20992,7 +20992,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -21038,7 +21038,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21083,7 +21083,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -21131,7 +21131,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -21177,7 +21177,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21222,7 +21222,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -21270,7 +21270,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -21316,7 +21316,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21361,7 +21361,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -21409,7 +21409,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -21455,7 +21455,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21500,7 +21500,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -21548,7 +21548,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -21594,7 +21594,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21639,7 +21639,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3088683238802637e-05,
-      "max": 5.5448814950267576e-05
+      "max": 5.555823914688592e-05
      },
      "unit": "L"
     },
@@ -21687,7 +21687,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3088683238802637e-05,
-       "max": 5.5448814950267576e-05
+       "max": 5.555823914688592e-05
       },
       "unit": "L"
      }
@@ -21733,7 +21733,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21778,7 +21778,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -21826,7 +21826,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -21872,7 +21872,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -21917,7 +21917,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1070686686567226e-05,
-      "max": 5.28519493933639e-05
+      "max": 5.295624886499858e-05
      },
      "unit": "L"
     },
@@ -21965,7 +21965,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1070686686567226e-05,
-       "max": 5.28519493933639e-05
+       "max": 5.295624886499858e-05
       },
       "unit": "L"
      }
@@ -22011,7 +22011,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22056,7 +22056,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.083659908650792e-05,
-      "max": 5.2550712988763085e-05
+      "max": 5.2654417992299655e-05
      },
      "unit": "L"
     },
@@ -22104,7 +22104,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.083659908650792e-05,
-       "max": 5.2550712988763085e-05
+       "max": 5.2654417992299655e-05
       },
       "unit": "L"
      }
@@ -22150,7 +22150,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22195,7 +22195,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.083659908650792e-05,
-      "max": 5.2550712988763085e-05
+      "max": 5.2654417992299655e-05
      },
      "unit": "L"
     },
@@ -22243,7 +22243,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.083659908650792e-05,
-       "max": 5.2550712988763085e-05
+       "max": 5.2654417992299655e-05
       },
       "unit": "L"
      }
@@ -22289,7 +22289,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22334,7 +22334,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -22382,7 +22382,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -22428,7 +22428,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22473,7 +22473,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -22521,7 +22521,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -22567,7 +22567,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22612,7 +22612,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3246086969877005e-05,
-      "max": 5.565137046370607e-05
+      "max": 5.576119438887314e-05
      },
      "unit": "L"
     },
@@ -22660,7 +22660,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3246086969877005e-05,
-       "max": 5.565137046370607e-05
+       "max": 5.576119438887314e-05
       },
       "unit": "L"
      }
@@ -22706,7 +22706,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22751,7 +22751,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3246086969877005e-05,
-      "max": 5.565137046370607e-05
+      "max": 5.576119438887314e-05
      },
      "unit": "L"
     },
@@ -22799,7 +22799,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3246086969877005e-05,
-       "max": 5.565137046370607e-05
+       "max": 5.576119438887314e-05
       },
       "unit": "L"
      }
@@ -22845,7 +22845,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -22890,7 +22890,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -22938,7 +22938,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -22984,7 +22984,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23029,7 +23029,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -23077,7 +23077,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -23123,7 +23123,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23168,7 +23168,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.193842520402846e-05,
-      "max": 5.396860158283249e-05
+      "max": 5.407510468621015e-05
      },
      "unit": "L"
     },
@@ -23216,7 +23216,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.193842520402846e-05,
-       "max": 5.396860158283249e-05
+       "max": 5.407510468621015e-05
       },
       "unit": "L"
      }
@@ -23262,7 +23262,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23307,7 +23307,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -23355,7 +23355,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -23401,7 +23401,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23446,7 +23446,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -23494,7 +23494,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -23540,7 +23540,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23585,7 +23585,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -23633,7 +23633,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -23679,7 +23679,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23724,7 +23724,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3246086969877005e-05,
-      "max": 5.565137046370607e-05
+      "max": 5.576119438887314e-05
      },
      "unit": "L"
     },
@@ -23772,7 +23772,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3246086969877005e-05,
-       "max": 5.565137046370607e-05
+       "max": 5.576119438887314e-05
       },
       "unit": "L"
      }
@@ -23818,7 +23818,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -23863,7 +23863,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.3246086969877005e-05,
-      "max": 5.565137046370607e-05
+      "max": 5.576119438887314e-05
      },
      "unit": "L"
     },
@@ -23911,7 +23911,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.3246086969877005e-05,
-       "max": 5.565137046370607e-05
+       "max": 5.576119438887314e-05
       },
       "unit": "L"
      }
@@ -23957,7 +23957,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24002,7 +24002,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24050,7 +24050,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24096,7 +24096,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24141,7 +24141,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24189,7 +24189,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24235,7 +24235,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24280,7 +24280,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24328,7 +24328,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24374,7 +24374,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24419,7 +24419,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24467,7 +24467,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24513,7 +24513,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24558,7 +24558,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24606,7 +24606,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24652,7 +24652,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24697,7 +24697,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.589773443951434e-05,
-      "max": 5.906365180547751e-05
+      "max": 5.918020961927311e-05
      },
      "unit": "L"
     },
@@ -24745,7 +24745,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.589773443951434e-05,
-       "max": 5.906365180547751e-05
+       "max": 5.918020961927311e-05
       },
       "unit": "L"
      }
@@ -24791,7 +24791,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24836,7 +24836,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.193842520402846e-05,
-      "max": 5.396860158283249e-05
+      "max": 5.407510468621015e-05
      },
      "unit": "L"
     },
@@ -24884,7 +24884,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.193842520402846e-05,
-       "max": 5.396860158283249e-05
+       "max": 5.407510468621015e-05
       },
       "unit": "L"
      }
@@ -24930,7 +24930,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -24975,7 +24975,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.193842520402846e-05,
-      "max": 5.396860158283249e-05
+      "max": 5.407510468621015e-05
      },
      "unit": "L"
     },
@@ -25023,7 +25023,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.193842520402846e-05,
-       "max": 5.396860158283249e-05
+       "max": 5.407510468621015e-05
       },
       "unit": "L"
      }
@@ -25069,7 +25069,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -25114,7 +25114,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.193842520402846e-05,
-      "max": 5.396860158283249e-05
+      "max": 5.407510468621015e-05
      },
      "unit": "L"
     },
@@ -25162,7 +25162,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.193842520402846e-05,
-       "max": 5.396860158283249e-05
+       "max": 5.407510468621015e-05
       },
       "unit": "L"
      }
@@ -25208,7 +25208,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -25253,7 +25253,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.1805237431580924e-05,
-      "max": 5.379720845607685e-05
+      "max": 5.390337332760558e-05
      },
      "unit": "L"
     },
@@ -25301,7 +25301,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.1805237431580924e-05,
-       "max": 5.379720845607685e-05
+       "max": 5.390337332760558e-05
       },
       "unit": "L"
      }
@@ -25347,7 +25347,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -25392,7 +25392,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00016928737819581275,
-      "max": 0.00021784802415457675
+      "max": 0.00021827793135907497
      },
      "unit": "L"
     },
@@ -25440,7 +25440,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00016928737819581275,
-       "max": 0.00021784802415457675
+       "max": 0.00021827793135907497
       },
       "unit": "L"
      }
@@ -25486,7 +25486,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -25531,7 +25531,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 4.171644558328256e-05,
-      "max": 5.3682946371573086e-05
+      "max": 5.3788885755202536e-05
      },
      "unit": "L"
     },
@@ -25579,7 +25579,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 4.171644558328256e-05,
-       "max": 5.3682946371573086e-05
+       "max": 5.3788885755202536e-05
       },
       "unit": "L"
      }
@@ -43508,7 +43508,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -43553,7 +43553,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00023706982148123196,
-      "max": 0.00030507408612960634
+      "max": 0.00030567612761261633
      },
      "unit": "L"
     },
@@ -43601,7 +43601,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00023706982148123196,
-       "max": 0.00030507408612960634
+       "max": 0.00030567612761261633
       },
       "unit": "L"
      }
@@ -43647,7 +43647,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -43692,7 +43692,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0002274843378581137,
-      "max": 0.00029273897473431384
+      "max": 0.00029331667377365146
      },
      "unit": "L"
     },
@@ -43740,7 +43740,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0002274843378581137,
-       "max": 0.00029273897473431384
+       "max": 0.00029331667377365146
       },
       "unit": "L"
      }
@@ -43786,7 +43786,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -43831,7 +43831,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0023340602243744936,
-      "max": 0.0030035931417735687
+      "max": 0.0030095205140141064
      },
      "unit": "L"
     },
@@ -43879,7 +43879,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0023340602243744936,
-       "max": 0.0030035931417735687
+       "max": 0.0030095205140141064
       },
       "unit": "L"
      }
@@ -43925,7 +43925,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -43970,7 +43970,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.01651036997616311,
-      "max": 0.021246424368436136
+      "max": 0.02128835263903333
      },
      "unit": "L"
     },
@@ -44018,7 +44018,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.01651036997616311,
-       "max": 0.021246424368436136
+       "max": 0.02128835263903333
       },
       "unit": "L"
      }
@@ -44064,7 +44064,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44109,7 +44109,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0014082210601104234,
-      "max": 0.001812173942247912
+      "max": 0.001815750135498228
      },
      "unit": "L"
     },
@@ -44157,7 +44157,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0014082210601104234,
-       "max": 0.001812173942247912
+       "max": 0.001815750135498228
       },
       "unit": "L"
      }
@@ -44203,7 +44203,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44248,7 +44248,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00023908781803346735,
-      "max": 0.00030767095168651
+      "max": 0.00030827811789450367
      },
      "unit": "L"
     },
@@ -44296,7 +44296,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00023908781803346735,
-       "max": 0.00030767095168651
+       "max": 0.00030827811789450367
       },
       "unit": "L"
      }
@@ -44342,7 +44342,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44387,7 +44387,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.0005668867645032035,
-      "max": 0.0007295001132545057
+      "max": 0.0007309397285807748
      },
      "unit": "L"
     },
@@ -44435,7 +44435,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.0005668867645032035,
-       "max": 0.0007295001132545057
+       "max": 0.0007309397285807748
       },
       "unit": "L"
      }
@@ -44481,7 +44481,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44526,7 +44526,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00021688985595887778,
-      "max": 0.0002791054305605695
+      "max": 0.0002796562247937429
      },
      "unit": "L"
     },
@@ -44574,7 +44574,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00021688985595887778,
-       "max": 0.0002791054305605695
+       "max": 0.0002796562247937429
       },
       "unit": "L"
      }
@@ -44620,7 +44620,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44665,7 +44665,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00022697983872005487,
-      "max": 0.00029208975834508794
+      "max": 0.0002926661762031796
      },
      "unit": "L"
     },
@@ -44713,7 +44713,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00022697983872005487,
-       "max": 0.00029208975834508794
+       "max": 0.0002926661762031796
       },
       "unit": "L"
      }
@@ -44759,7 +44759,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44804,7 +44804,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00022697983872005487,
-      "max": 0.00029208975834508794
+      "max": 0.0002926661762031796
      },
      "unit": "L"
     },
@@ -44852,7 +44852,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00022697983872005487,
-       "max": 0.00029208975834508794
+       "max": 0.0002926661762031796
       },
       "unit": "L"
      }
@@ -44898,7 +44898,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -44943,7 +44943,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00022697983872005487,
-      "max": 0.00029208975834508794
+      "max": 0.0002926661762031796
      },
      "unit": "L"
     },
@@ -44991,7 +44991,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00022697983872005487,
-       "max": 0.00029208975834508794
+       "max": 0.0002926661762031796
       },
       "unit": "L"
      }
@@ -45037,7 +45037,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -45082,7 +45082,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00021688985595887778,
-      "max": 0.0002791054305605695
+      "max": 0.0002796562247937429
      },
      "unit": "L"
     },
@@ -45130,7 +45130,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00021688985595887778,
-       "max": 0.0002791054305605695
+       "max": 0.0002796562247937429
       },
       "unit": "L"
      }
@@ -45176,7 +45176,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -45221,7 +45221,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00021688985595887778,
-      "max": 0.0002791054305605695
+      "max": 0.0002796562247937429
      },
      "unit": "L"
     },
@@ -45269,7 +45269,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00021688985595887778,
-       "max": 0.0002791054305605695
+       "max": 0.0002796562247937429
       },
       "unit": "L"
      }
@@ -45315,7 +45315,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -45360,7 +45360,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00024102509472361336,
-      "max": 0.0003101639426211375
+      "max": 0.0003107760285651155
      },
      "unit": "L"
     },
@@ -45408,7 +45408,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00024102509472361336,
-       "max": 0.0003101639426211375
+       "max": 0.0003107760285651155
       },
       "unit": "L"
      }
@@ -45454,7 +45454,7 @@
     },
     "datacenterWue": {
      "min": 0.13,
-     "max": 0.99
+     "max": 0.999
     }
    },
    "expected": {
@@ -45499,7 +45499,7 @@
      "name": "Water Consumption Footprint",
      "value": {
       "min": 0.00024102509472361336,
-      "max": 0.0003101639426211375
+      "max": 0.0003107760285651155
      },
      "unit": "L"
     },
@@ -45547,7 +45547,7 @@
       "name": "Water Consumption Footprint",
       "value": {
        "min": 0.00024102509472361336,
-       "max": 0.0003101639426211375
+       "max": 0.0003107760285651155
       },
       "unit": "L"
      }

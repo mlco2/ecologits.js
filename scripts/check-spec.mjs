@@ -5,8 +5,8 @@
  *
  * Three things are checked, none of which need network or Python:
  *
- * - `spec/data/models.json` and `spec/data/electricity_mixes.json` conform to the data
- *   schemas, so a malformed drop fails here rather than at runtime.
+ * - `spec/data/models.json`, `spec/data/electricity_mixes.json` and `spec/data/providers.json`
+ *   conform to the data schemas, so a malformed drop fails here rather than at runtime.
  * - `spec/manifest.json` conforms to the manifest schema.
  * - every vector the manifest lists exists and declares the matching `kind`.
  *
@@ -32,6 +32,7 @@ const ajv = new Ajv2020({ allErrors: true, strict: true });
 const CHECKS = [
     ["spec/schema/models.schema.json", "spec/data/models.json"],
     ["spec/schema/electricity_mixes.schema.json", "spec/data/electricity_mixes.json"],
+    ["spec/schema/providers.schema.json", "spec/data/providers.json"],
     ["spec/schema/manifest.schema.json", "spec/manifest.json"],
 ];
 

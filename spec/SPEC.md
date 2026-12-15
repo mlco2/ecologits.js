@@ -34,7 +34,7 @@ internal behaviours that are pinned for the port but are not part of this contra
 - **MAJOR** — a contract change that can alter output for the same inputs and bundled data,
   or removal or renaming of a vector outside a data refresh.
 - **MINOR** — additive vectors, new optional contract surface, or a refresh of the bundled
-  model registry or electricity mixes. A refresh can add or remove models and aliases,
+  model registry, electricity mixes or providers. A refresh can add or remove models and aliases,
   change estimates, and update or remove the corresponding conformance cases.
 - **PATCH** — clarifications and documentation only.
 
@@ -73,6 +73,14 @@ electricity consumed plus a list of warning codes:
 | `pe`   | MJ/kWh      | Primary Energy                           |
 | `gwp`  | kgCO2eq/kWh | Global Warming Potential                 |
 | `wue`  | L/kWh       | Water Usage Effectiveness                |
+
+### 3.3 Providers
+
+Schema: [`schema/providers.schema.json`](./schema/providers.schema.json).
+
+Each provider carries its default datacenter `location` (a zone of §3.2), `pue` and `wue`
+(L/kWh), each with the URLs it comes from. PUE and WUE are a number or a `{ min, max }`
+interval.
 
 ## 4. Estimator contract
 
