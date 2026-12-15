@@ -74,6 +74,14 @@ electricity consumed plus a list of warning codes:
 | `gwp`  | kgCO2eq/kWh | Global Warming Potential                 |
 | `wue`  | L/kWh       | Water Usage Effectiveness                |
 
+### 3.3 Providers
+
+Schema: [`schema/providers.schema.json`](./schema/providers.schema.json).
+
+Each provider carries its default datacenter `location` (a zone of §3.2), `pue` and `wue`
+(L/kWh), each with the URLs it comes from. PUE and WUE are a number or a `{ min, max }`
+interval.
+
 ## 4. Estimator contract
 
 Given model active and total parameter counts, an output token count, the electricity-mix

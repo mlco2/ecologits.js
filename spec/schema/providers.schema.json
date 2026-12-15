@@ -1,0 +1,112 @@
+{
+    "$schema": "https://json-schema.org/draft/2020-12/schema",
+    "$id": "https://ecologits.ai/spec/schema/providers.schema.json",
+    "title": "providers.json",
+    "description": "Default datacenter location, PUE and WUE (L/kWh) per provider, each with its source URLs.",
+    "type": "object",
+    "required": ["providers"],
+    "properties": {
+        "providers": {
+            "type": "object",
+            "required": [
+                "anthropic",
+                "mistralai",
+                "openai",
+                "huggingface_hub",
+                "cohere",
+                "google_genai"
+            ],
+            "properties": {
+                "anthropic": {
+                    "$ref": "#/$defs/provider"
+                },
+                "mistralai": {
+                    "$ref": "#/$defs/provider"
+                },
+                "openai": {
+                    "$ref": "#/$defs/provider"
+                },
+                "huggingface_hub": {
+                    "$ref": "#/$defs/provider"
+                },
+                "cohere": {
+                    "$ref": "#/$defs/provider"
+                },
+                "google_genai": {
+                    "$ref": "#/$defs/provider"
+                }
+            },
+            "additionalProperties": false
+        }
+    },
+    "additionalProperties": false,
+    "$defs": {
+        "sources": {
+            "type": "array",
+            "items": {
+                "type": "string",
+                "minLength": 1
+            }
+        },
+        "valueOrRange": {
+            "oneOf": [
+                {
+                    "type": "number"
+                },
+                {
+                    "type": "object",
+                    "required": ["min", "max"],
+                    "properties": {
+                        "min": {
+                            "type": "number"
+                        },
+                        "max": {
+                            "type": "number"
+                        }
+                    },
+                    "additionalProperties": false
+                }
+            ]
+        },
+        "provider": {
+            "type": "object",
+            "required": ["location", "pue", "wue"],
+            "properties": {
+                "location": {
+                    "type": "object",
+                    "required": ["value", "sources"],
+                    "properties": {
+                        "value": {
+                            "type": "string",
+                            "minLength": 1
+                        },
+                        "sources": {
+                            "$ref": "#/$defs/sources"
+                        }
+                    },
+                    "additionalProperties": false
+                },
+                "pue": {
+                    "$ref": "#/$defs/sourcedValueOrRange"
+                },
+                "wue": {
+                    "$ref": "#/$defs/sourcedValueOrRange"
+                }
+            },
+            "additionalProperties": false
+        },
+        "sourcedValueOrRange": {
+            "type": "object",
+            "required": ["value", "sources"],
+            "properties": {
+                "value": {
+                    "$ref": "#/$defs/valueOrRange"
+                },
+                "sources": {
+                    "$ref": "#/$defs/sources"
+                }
+            },
+            "additionalProperties": false
+        }
+    }
+}

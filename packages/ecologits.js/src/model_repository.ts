@@ -72,7 +72,7 @@ function toArchitectureType(value: string): ArchitectureTypes {
     throw new EcoLogitsValueError(`Invalid architecture type: ${value}`);
 }
 
-function toValueOrRange(value: ValueOrRangeData): ValueOrRange {
+export function toValueOrRange(value: ValueOrRangeData): ValueOrRange {
     return typeof value === "number" ? value : new RangeValue(value.min, value.max);
 }
 
