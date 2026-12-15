@@ -137,6 +137,10 @@
                         "type": "string"
                     }
                 },
+                "notes": {
+                    "description": "Free-text explanation of how the architecture was estimated.",
+                    "type": ["string", "null"]
+                },
                 "deployment": {
                     "$ref": "#/$defs/deployment"
                 }
