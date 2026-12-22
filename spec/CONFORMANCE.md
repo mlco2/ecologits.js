@@ -9,8 +9,8 @@ implementation (the TypeScript package).
 An implementation conforms to this spec, at a given `specVersion`, when:
 
 1. It reproduces every case in the contract vectors (see `manifest.json`) within tolerance.
-2. Its bundled data files validate against `schema/models.schema.json` and
-   `schema/electricity_mixes.schema.json`.
+2. Its bundled data files validate against `schema/models.schema.json`,
+   `schema/electricity_mixes.schema.json` and `schema/providers.schema.json`.
 3. It does not change the §4–§6 outputs to accommodate an extension.
 
 Conformance is defined on the observable output only. How an implementation is structured, the

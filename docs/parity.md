@@ -6,7 +6,10 @@ The language-neutral contract — what any implementation must reproduce — liv
 [`spec/`](../spec); this document is the port-specific companion to it.
 
 Reference version: **`ecologits` 0.12.0**, commit `ec1a73503616b83827305e2f89b9c5da0f65d177`,
-recorded in [`spec/manifest.json`](../spec/manifest.json).
+recorded in [`spec/manifest.json`](../spec/manifest.json). Exception: the `huggingface_hub` cases
+of `spec/vectors/estimator.json` and `spec/vectors/high-level.json` were regenerated after
+`ecologits` started reading `PROVIDER_CONFIG_MAP` from `providers.json` (WUE max 0.99 → 0.999).
+The other cases were not regenerated, because `ecologits` 3d6a665 (GPU rounding) is not ported yet.
 
 ## Module mapping
 
