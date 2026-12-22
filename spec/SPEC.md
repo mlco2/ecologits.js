@@ -48,8 +48,8 @@ from. The spec version is independent of the `ecologits` package version.
 Schema: [`schema/models.schema.json`](./schema/models.schema.json).
 
 Each model entry carries a provider (from the enumerated set), a name unique within that
-provider, an architecture, a list of warning codes, provenance sources and an optional
-deployment block.
+provider, an architecture, a list of warning codes, provenance sources, optional
+free-text `notes` (which do not affect output) and an optional deployment block.
 
 The architecture is either `dense` with a single parameter count, or `moe` with `total` and
 `active` counts. A parameter count is a number or an explicit `{ min, max }` interval.

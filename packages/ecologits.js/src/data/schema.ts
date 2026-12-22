@@ -33,6 +33,7 @@ export interface ModelData {
     architecture: ArchitectureData;
     warnings: string[] | null;
     sources: string[] | null;
+    notes?: string | null;
     deployment: DeploymentData | null;
 }
 
