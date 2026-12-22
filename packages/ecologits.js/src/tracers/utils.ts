@@ -1,9 +1,10 @@
+import { PROVIDER_DATA } from "../data/providers.generated.js";
 import { electricityMixes } from "../electricity_mix_repository.js";
 import { EcoLogitsValueError } from "../exceptions.js";
 import { computeLlmImpacts } from "../impacts/llm.js";
 import type { ADPe, Embodied, Energy, GWP, Impacts, PE, Usage, WCF } from "../impacts/modeling.js";
 import { logger } from "../log.js";
-import { isParametersMoE, models, type Providers } from "../model_repository.js";
+import { isParametersMoE, models, toValueOrRange, type Providers } from "../model_repository.js";
 import { ModelNotRegisteredError, ZoneNotRegisteredError } from "../status_messages.js";
 import type { ErrorMessage, WarningMessage } from "../status_messages.js";
 import { RangeValue, type ValueOrRange } from "../utils/range_value.js";
@@ -111,38 +112,16 @@ export interface ProviderConfig {
     datacenterWue: ValueOrRange;
 }
 
-export const PROVIDER_CONFIG_MAP: Readonly<Record<Providers, ProviderConfig>> = {
-    anthropic: {
-        datacenterLocation: "USA",
-        datacenterPue: new RangeValue(1.09, 1.14),
-        datacenterWue: new RangeValue(0.13, 0.999),
-    },
-    cohere: {
-        datacenterLocation: "USA",
-        datacenterPue: 1.09,
-        datacenterWue: 0.999,
-    },
-    google_genai: {
-        datacenterLocation: "USA",
-        datacenterPue: 1.09,
-        datacenterWue: 0.999,
-    },
-    huggingface_hub: {
-        datacenterLocation: "USA",
-        datacenterPue: new RangeValue(1.09, 1.14),
-        datacenterWue: new RangeValue(0.13, 0.99),
-    },
-    mistralai: {
-        datacenterLocation: "SWE",
-        datacenterPue: 1.16,
-        datacenterWue: 0.09,
-    },
-    openai: {
-        datacenterLocation: "USA",
-        datacenterPue: 1.2,
-        datacenterWue: 0.569,
-    },
-};
+export const PROVIDER_CONFIG_MAP = Object.fromEntries(
+    Object.entries(PROVIDER_DATA).map(([provider, data]) => [
+        provider,
+        {
+            datacenterLocation: data.location.value,
+            datacenterPue: toValueOrRange(data.pue.value),
+            datacenterWue: toValueOrRange(data.wue.value),
+        },
+    ]),
+) as Readonly<Record<Providers, ProviderConfig>>;
 
 /** Arguments of {@link llmImpacts}. */
 export interface LlmImpactsParams {

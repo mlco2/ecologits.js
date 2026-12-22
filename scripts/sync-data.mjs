@@ -2,8 +2,8 @@
 /**
  * Compiles the spec's model data into the TypeScript data modules.
  *
- * The data lives in the spec tree at `spec/data/`: `models.json`, `electricity_mixes.json`
- * and the `source.json` provenance file. It is the same data the Python package ships as
+ * The data lives in the spec tree at `spec/data/`: `models.json`, `electricity_mixes.json`,
+ * `providers.json` and the `source.json` provenance file. It is the same data the Python package ships as
  * `ecologits/data/`, kept here so this package has no filesystem or network dependency at
  * runtime. The JSON is compiled to typed modules instead of being fetched on import, which
  * replaced an implementation that downloaded a stale `models.csv` over the network on
@@ -33,7 +33,7 @@ const DATA_OUT_DIR = path.join(REPO_ROOT, "packages", "ecologits.js", "src", "da
 const SPEC_DATA_DIR = path.join(REPO_ROOT, "spec", "data");
 const CHECK_ONLY = process.argv.includes("--check");
 
-const DATA_FILES = ["models.json", "electricity_mixes.json"];
+const DATA_FILES = ["models.json", "electricity_mixes.json", "providers.json"];
 const SOURCE_FILE = "source.json";
 
 /**
@@ -75,6 +75,7 @@ function generate(data, source) {
 
     const models = data["models.json"];
     const mixes = data["electricity_mixes.json"];
+    const providers = data["providers.json"];
 
     const files = new Map();
     files.set(
@@ -93,6 +94,12 @@ function generate(data, source) {
             "ElectricityMixData",
             mixes.electricity_mixes ?? [],
         ),
+    );
+    files.set(
+        "providers.generated.ts",
+        banner("Provider datacenter assumptions, compiled from ecologits/data/providers.json.") +
+            `import type { ProviderData } from "./schema.js";\n\n` +
+            `export const PROVIDER_DATA: Readonly<Record<string, ProviderData>> = ${JSON.stringify(providers.providers, null, 2)};\n`,
     );
     files.set(
         "source.generated.ts",

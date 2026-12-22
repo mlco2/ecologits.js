@@ -2,7 +2,7 @@
 // AUTO-GENERATED FILE -- DO NOT EDIT.
 // LLM model registry, compiled from ecologits/data/models.json.
 //
-// Source of truth: ecologits v0.12.0 (ec1a73503616)
+// Source of truth: ecologits v0.12.0 (72aa520ce223)
 // Regenerate with: npm run sync-data
 import type { AliasData, ModelData } from "./schema.js";
 
