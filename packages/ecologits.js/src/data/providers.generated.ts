@@ -2,7 +2,7 @@
 // AUTO-GENERATED FILE -- DO NOT EDIT.
 // Provider datacenter assumptions, compiled from ecologits/data/providers.json.
 //
-// Source of truth: ecologits v0.12.0 (7b6cbe456054)
+// Source of truth: ecologits v0.12.0 (72aa520ce223)
 // Regenerate with: npm run sync-data
 import type { ProviderData } from "./schema.js";
 

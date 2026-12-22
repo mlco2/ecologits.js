@@ -2,7 +2,7 @@
 // AUTO-GENERATED FILE -- DO NOT EDIT.
 // Electricity mix impact factors, compiled from ecologits/data/electricity_mixes.json.
 //
-// Source of truth: ecologits v0.12.0 (7b6cbe456054)
+// Source of truth: ecologits v0.12.0 (72aa520ce223)
 // Regenerate with: npm run sync-data
 import type { ElectricityMixData } from "./schema.js";
 
